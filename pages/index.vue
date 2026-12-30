@@ -3,7 +3,6 @@
     <aside class="w-full lg:w-[300px] p-8 bg-slate-900 text-slate-500">
       <img src="assets/images/client/nino.jpg" class="w-40 mb-5 rounded-full" alt="Profilbild" style="margin: 0 auto; display: block;">
       <h1 class="text-4xl text-center mb-10">Nino Biuk</h1>
-      <p class="text-2xl text-left lg:text-center mb-4">Steckbrief</p>
       <ul style="line-height: 1.8rem;">
         <li><i class="mdi mdi-laptop me-2"></i>Software & DevOps Engineer</li>
         <li><i class="mdi mdi-monitor me-2"></i>OS: Linux, macOS</li>
