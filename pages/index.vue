@@ -13,7 +13,6 @@
     </aside>
 
     <main class="w-full lg:flex-1 p-10 text-slate-400">
-      <h1 class="text-4xl lg:text-6xl font-semibold mb-5">Stack</h1>
       <div class="mb-10 text-xl lg:text-3xl flex flex-row gap-4 lg:gap-10 overflow-x-auto whitespace-nowrap">
         <button
           class="shrink-0 text-left py-2 px-3 lg:py-0 lg:px-0 text-blue-600"
