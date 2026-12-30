@@ -14,15 +14,6 @@
     </aside>
 
     <main class="w-full lg:flex-1 p-10 text-slate-400">
-      <div class="mb-10">
-        <h1 class="text-4xl lg:text-6xl font-semibold mb-5">Vorwort</h1>
-        <p style="line-height: 2em">Diese Seite zeigt einen Überblick über meinen technischen Fokus und meine Arbeitsweise.
-          In den letzten Jahren habe ich mich vom Full-Stack-Entwickler gezielt in Richtung Backend Engineering weiterentwickelt.
-          <br>Mit wachsender Erfahrung wurde schnell klar, dass moderne, skalierbare Software ohne ein solides Verständnis von Architektur, Infrastruktur und Deployment nicht auskommt.
-          Daraus entwickelte sich über die Jahre ein klarer Fokus auf DevOps-Themen.
-        </p>
-      </div>
-
       <h1 class="text-4xl lg:text-6xl font-semibold mb-5">Stack</h1>
       <div class="mb-10 text-xl lg:text-3xl flex flex-row gap-4 lg:gap-10 overflow-x-auto whitespace-nowrap">
         <button
@@ -88,7 +79,7 @@
                 <li>
                   <span class="text-blue-600 text-2xl">Versionierung mit git</span>
                   <ul class="mt-2">
-                    <li>Grundlegende git-Kommandos (add, commit, pull, push, fetch, checkout, branch, log, history...)</li>
+                    <li>git</li>
                     <li>Verschiedene Flows wie GitLab Flow</li>
                     <li>Merge und Rebase</li>
                     <li>GitLab CI, GitHub Actions, Umgebungsvariablen, Secrets, OIDC</li>
@@ -101,8 +92,9 @@
                   <span class="text-blue-600 text-2xl">Container-Orchestrierung</span>
                   <ul class="mt-2">
                     <li>Kubernetes</li>
-                    <li>Nodes, Pods, Services, Replicas</li>
-                    <li>Load Balancing mit Ingress</li>
+                    <li>Nodes, Pods, Services, Ingress, Replicas</li>
+                    <li>Secret Verwaltung (Vault)</li>
+                    <li>Load Balancing</li>
                     <li>Helm</li>
                     <li>ArgoCD</li>
                   </ul>
